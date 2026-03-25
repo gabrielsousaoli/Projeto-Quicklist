@@ -36,6 +36,7 @@
     --ff-sans: 'Inter', system-ui, sans-serif;
     --fw-base: 400;
     --fw-md: 500;
+    --fw-semi-bold: 600;
     --fw-bold: 800;
 
     --fs-sm: 0.875rem;
@@ -54,6 +55,19 @@
 }
 
 html{
+    
+    font-family: var(--ff-sans);
+    font-weight: var(--fw-base);
+    font-size: var(--fs-base);
+    line-height: 1.6;
+    color: var(--text-color-primary);
+
+    overflow-x: hidden;
+
+    scroll-behavior: smooth;
+}
+
+html{
     font-family: var(--ff-sans);
     font-weight: var(--fw-base);
     font-size: var(--fs-base);
@@ -66,13 +80,44 @@ html{
 }
 
 body{
+    
+    width: 100vw;
     background-color: var(--bg-primary);
+    margin-inline: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+
+}
+
+strong{
+    line-height: 1.2;
+    color: var(--text-color-primary);
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-lg);
+    
 }
 
 a{
     text-decoration: none;
     color: inherit;
 }
+
+.desktop-only{
+    display: none;
+}
+
+.container { 
+    width: 20.375rem; 
+    text-align: center; 
+}
+
+
+
+
+
 
 @media (width >= 80em){
     :root{
@@ -87,5 +132,9 @@ a{
         --py-base: 1.5rem;
         --py-lg: 2.5rem;
         --py-xl: 5rem;
+    }
+
+    .desktop-only{
+        display: block;
     }
 }

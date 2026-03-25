@@ -8,17 +8,47 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quicklist</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style/index.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div>
-        <a href="#">
-            <- Voltar 
-        </a>
-    </div>
-    
+    <header>
+        <div>
+            <img class="desktop-only" src="assets/logo.svg" alt="Logo do Quicklist">
+        </div>
+    </header>
+    <main>
+        <div>
+            <a href="#">
+                <- Voltar 
+            </a>
+        </div>
+        <div>
+            <strong>
+                Compras da semana
+            </strong>
+        </div>
+        
+        
+        <form action="#">
+            <div class="">
+                <input type="text" placeholder="Adicione um novo item">
+                <button type="submit" class="button" id="bnt">Adicionar item</button>
+            </div>    
+        </form>
+        <ul>
+            <li>
+                <div class="iten">
+                    <input type="checkbox">
+                    <label>Pão de forma</label>
+                    <span></span>
 
-    <script src="script.js"></script>
-</body>
-</html>
+                </div>
+            </li>
+        </ul>
+        
+    </main>
+
+        <script src="script.js"></script>
+    </body>
+    </html>

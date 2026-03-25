@@ -1,0 +1,13 @@
+main{
+
+    width: 39.375rem;
+
+   & div:nth-child(1){
+    margin-top: 3.875rem;
+    
+   }
+
+   & div:nth-child(2){
+    margin-top: 1rem;
+   }
+}
