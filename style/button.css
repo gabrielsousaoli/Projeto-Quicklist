@@ -1,0 +1,21 @@
+button {
+  cursor: pointer;
+}
+
+.button {
+  height: 2.75rem;
+  background-color: var(--color-brand);
+  border-radius: .75rem;
+  border: none;
+  color: var(--always-white);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semi-bold);
+
+  padding: 0 16px;
+  transition: background-color 0.2s;
+
+}
+
+.button:hover {
+  background-color: var(--color-brand-hover);
+}
