@@ -9,10 +9,3 @@ form {
 
 
 
-ul {
-  list-style-type: none;
-  margin-top: 42px;
-
-  overflow-y: scroll;
-  max-height: 250px;
-}
