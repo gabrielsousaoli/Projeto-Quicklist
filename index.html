@@ -14,7 +14,7 @@
 <body>
     <header>
         <div>
-            <img class="desktop-only" src="assets/logo.svg" alt="Logo do Quicklist">
+            <img src="assets/logo.svg" alt="Logo do Quicklist">
         </div>
     </header>
     <main>
@@ -31,20 +31,20 @@
         
         
         <form>
-                <input type="text" placeholder="Adicione um novo item">
-                <button type="submit" class="button" id="bnt">Adicionar item</button>    
+                <input type="text" id="inputText" placeholder="Adicione um novo item">
+
+                <button type="submit" class="button" id="bnt">Adicionar item</button>   
+                 
         </form>
-        <ul>
+        <ul id="list">
             <li>
                 <div class="item">
-                    <!-- <input type="checkbox"> -->
                     <label class="checkbox-custom">
                     <input type="checkbox" />
                     <span class="checkmark"></span>
                         Pão de forma
                     </label>
                     <span class="bin"></span>
-
                 </div>
             </li>
         </ul>

@@ -3,7 +3,7 @@ main{
     width: 39.375rem;
 
    & div:nth-child(1){
-    margin-top: 3.875rem;
+
         a{
             color: var(--color-brand);
             font-size: 0.875rem;

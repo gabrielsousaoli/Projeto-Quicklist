@@ -1,13 +1,15 @@
 ul {
   list-style-type: none;
   max-height: 3.0625rem;
+  margin-top: 2.5rem;
 
   & li{
-    
+
+    margin-top: .75rem;
+
     & .item{
         display: flex;
         align-items: center;
-        gap: .75rem;
         background-color: #fff;
         border-radius: .75rem;
          
