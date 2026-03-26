@@ -1,0 +1,33 @@
+alert {
+    
+    width: 39.1875rem;
+    bottom: 8.5625rem;
+    position: fixed;
+    & div{
+        display: flex;
+        align-items: center;
+        position: relative;
+        gap: .5rem;
+        padding: .75rem;
+        background-color: var(--color-danger);
+        border-radius: .75rem;
+        color: var(--always-white);
+        
+        & p{
+            font-size: var(--fs-base);
+            font-weight: var(--fw-semi-bold);
+            
+        }
+
+        & span {
+            position: absolute;
+            width: 1.5rem;
+            height: 1.5rem;
+            background: url(../assets/icons/delete-small.svg);
+            background-size: cover;
+            cursor: pointer;
+            right: .75rem;
+            
+        }
+    }
+}

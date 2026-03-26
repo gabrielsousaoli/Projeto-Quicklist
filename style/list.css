@@ -73,3 +73,4 @@ ul {
 .checkbox-custom input:checked ~ .itenName {
     text-decoration: line-through;
     color: #a0a0a0;
+}

@@ -45,13 +45,6 @@
     --fs-xl: 1.5rem;
     --fs-2xl: 2.5rem;
 
-    /* Padding lateral - mobile*/
-    --px-lg: 1.5rem;
-
-    /* Pading vertical - mobile*/
-    --py-base: 1rem;
-    --py-lg: 1.5rem;
-    --py-xl: 3rem;
 }
 
 html{
