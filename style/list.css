@@ -69,3 +69,7 @@ ul {
     margin-right: 1.25rem;
     cursor: pointer;
 }
+
+.checkbox-custom input:checked ~ .itenName {
+    text-decoration: line-through;
+    color: #a0a0a0;

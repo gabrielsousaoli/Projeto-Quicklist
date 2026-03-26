@@ -16,7 +16,7 @@ button.onclick = function () {
             <label class="checkbox-custom">
             <input type="checkbox" />
             <span class="checkmark"></span>
-            ${valor}
+            <span class="itenName">${valor}</span>
             </label>
             <span class="bin"></span>
         `
@@ -31,49 +31,13 @@ button.onclick = function () {
 
 form.onsubmit = (event) => {
     event.preventDefault();
-
 }
 
-
-/*
-OBJETO DE ESTUDO
-const form = document.querySelector('form')
-const input = document.querySelector('input')
-
-
-form.onsubmit = (event) => {
-    event.preventDefault();
-
-}
-
-form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const value = input.value
-
-    console.log(value)
-})*/
-/*
-//keydown - quando uma tecla é precionada (captura tudo que foi teclado, incluindo CTRL, SHIFT, e etc).
-
-// input.addEventListener('keydown', (event) => {
-//     console.log(event.key)
-// })
-
-//keypress - quando uma tecla é precionada, mas captura apenas os caracteres (letras, números, e etc).
-
-// input.addEventListener('keypress', (event) => {
-//     console.log(event.key)
-// })
-
-input.addEventListener('input', () => {
-    const value = input.value
-
-    const regex = /\D+/g
-
-    //Retorna o padrão encontado na string, ou null caso não encontre nada.
-    //console.log(value.match(regex))
-
-
-})*/
-
+// Delegação de eventos para remover itens ao clicar no .bin
+list.addEventListener('click', (event) => {
+    if (event.target.classList.contains('bin')) {
+        const item = event.target.closest('li');
+        if (item) item.remove();
+    }
+});
 
