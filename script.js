@@ -38,6 +38,17 @@ list.addEventListener('click', (event) => {
     if (event.target.classList.contains('bin')) {
         const item = event.target.closest('li');
         if (item) item.remove();
+
+        // Mostrar alerta ao remover item com fade-in/fade-out
+        const alerta = document.getElementById('alert');
+        if (alerta) {
+            alerta.classList.add('mostrar');
+            setTimeout(() => {
+                alerta.classList.remove('mostrar');
+            }, 2000); // alerta some após 2 segundos
+        }
     }
 });
+
+
 

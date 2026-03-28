@@ -31,3 +31,15 @@ alert {
         }
     }
 }
+
+alert {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s;
+    display: block;
+}
+
+alert.mostrar {
+    opacity: 1;
+    pointer-events: auto;
+}
